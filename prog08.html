@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./prog08.js"defer></script>
+    <title>Conversão</title>
+</head>
+<body>
+    <h1>Sistema para Conversãode Escala de Temperatura por Volts mo Arduino</h1>
+    <br>
+    <label for="tempMax">Digite a temperatura máxima da Escala</label><br>
+    <input type="text"  id="tempMax"><br><br>
+
+    <label for="tenAr">Digite a tensão máxima do Arduino</label><br>
+    <input type="text"  id="tenAr"><br><br>
+
+    <label for="temSen">Digite a Temperatura do Sensor</label><br>
+    <input type="text"  id="temSen"><br><br>
+    <button onclick="principal()">Calcular</button>
+    <div id="resposta"></div>
+</body>
+</html>
